@@ -1,0 +1,7 @@
+# Installed packages and generated build output.
+node_modules/
+dist/
+
+# Local editor and environment files.
+.vscode/
+.env*
